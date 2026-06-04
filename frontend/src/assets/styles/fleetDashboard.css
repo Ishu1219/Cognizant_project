@@ -1,0 +1,202 @@
+.fm-welcome-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #134e4a 0%, #0d3d39 100%);
+  border-radius: 12px;
+  padding: 1.2rem 1.5rem;
+  margin-bottom: 1.25rem;
+  border: 1px solid rgba(45, 212, 191, 0.2);
+}
+ 
+.fm-welcome-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+ 
+.fm-welcome-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(45, 212, 191, 0.25);
+  color: #2dd4bf;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  border: 2px solid rgba(45, 212, 191, 0.4);
+  flex-shrink: 0;
+}
+ 
+.fm-welcome-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+}
+ 
+.fm-welcome-sub {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-top: 2px;
+}
+ 
+.fm-welcome-badge {
+  background: rgba(45, 212, 191, 0.15);
+  color: #2dd4bf;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid rgba(45, 212, 191, 0.3);
+  letter-spacing: 0.3px;
+}
+ 
+
+.fm-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+  margin-bottom: 1.5rem;
+}
+ 
+
+.fm-stat-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid #e0e8e8;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: box-shadow 0.15s, transform 0.15s;
+  border-left: 3px solid var(--accent, #134e4a);
+  cursor: pointer;
+}
+ 
+.fm-stat-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+ 
+
+.fm-stat-icon {
+  font-size: 22px;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--icon-bg, rgba(19, 78, 74, 0.07));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+ 
+.fm-stat-body {
+  display: flex;
+  flex-direction: column;
+}
+ 
+.fm-stat-value {
+  font-size: 22px;
+  font-weight: 800;
+  color: #1a1a1a;
+  line-height: 1.1;
+}
+ 
+.fm-stat-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  margin-top: 2px;
+}
+ 
+.fm-stat-sub {
+  font-size: 10px;
+  color: #9ca3af;
+  margin-top: 1px;
+}
+ 
+
+.fm-section-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+  margin-top: 1.5rem;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e0e8e8;
+}
+ 
+
+.fm-view-all {
+  padding: 12px 16px;
+  border-top: 1px solid #f3f4f6;
+  text-align: center;
+}
+ 
+.fm-view-all-btn {
+  background: transparent;
+  border: none;
+  color: #134e4a;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+ 
+.fm-view-all-btn:hover { text-decoration: underline; }
+ 
+
+.fm-overdue-date {
+  color: #dc2626;
+  font-weight: 700;
+  font-size: 12px;
+}
+ 
+
+.fm-quick-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 1.5rem;
+}
+ 
+.fm-action-card {
+  background: #fff;
+  border: 0.5px solid #e0e8e8;
+  border-radius: 12px;
+  padding: 1.4rem;
+  cursor: pointer;
+  transition: box-shadow 0.18s, transform 0.18s;
+}
+ 
+.fm-action-card:hover {
+  box-shadow: 0 4px 16px rgba(19, 78, 74, 0.12);
+  transform: translateY(-2px);
+}
+ 
+.fm-action-icon  { font-size: 28px; margin-bottom: 10px; }
+.fm-action-title { font-size: 14px; font-weight: 700; color: #1a1a1a; margin-bottom: 6px; }
+.fm-action-desc  { font-size: 12px; color: #6b7280; line-height: 1.5; }
+ 
+
+.fm-tables-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+ 
+@media (max-width: 900px) {
+  .fm-tables-grid { grid-template-columns: 1fr; }
+}
+ 
+
+.badge.fm-sch  { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
+.badge.fm-prog { background: #fffbeb; color: #d97706; border: 1px solid #fde68a; }
+.badge.fm-done { background: #f0fdf4; color: #16a34a; border: 1px solid #bbf7d0; }
+.badge.fm-over { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+.badge.fm-can  { background: #fef2f2; color: #dc2626; border: 1px solid #fecaca; }
+.badge.fm-neu  { background: #f9fafb; color: #6b7280; border: 1px solid #e5e7eb; }

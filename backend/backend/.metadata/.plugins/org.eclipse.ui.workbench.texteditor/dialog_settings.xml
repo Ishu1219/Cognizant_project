@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<list key="findhistory">
+			<item value="authenticationProvider"/>
+			<item value="DaoAuthenticationProvider"/>
+			<item value="driver"/>
+			<item value="CREATEREP"/>
+			<item value="PassengerReport saved = reportRepository.save(report);"/>
+			<item value="TripLog updated = tripLogRepository.save(tripLog);"/>
+			<item value="long totalRe"/>
+			<item value="results.add(upsert(&quot;Total Passenger Reports&quot;,"/>
+		</list>
+	</section>
+</section>
